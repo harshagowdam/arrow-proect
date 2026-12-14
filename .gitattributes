@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.pdf binary
+*.db binary
+*.joblib binary
+*.gz binary
+results/*.csv -text
+results/lightgbm.txt -text

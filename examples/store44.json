@@ -1,0 +1,15 @@
+{
+  "store": 44,
+  "family": "BEVERAGES",
+  "days": 16,
+  "stock": {
+    "source": "illustrative",
+    "on_hand": 24000,
+    "safety_stock": 3500,
+    "lead_days": 3,
+    "pack_size": 12,
+    "inbound_units": 10000,
+    "inbound_day": 6
+  },
+  "use_llm": false
+}

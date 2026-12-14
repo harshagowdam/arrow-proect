@@ -1,0 +1,39 @@
+{
+  "source": "Corporación Favorita | Kaggle Store Sales - Time Series Forecasting",
+  "raw_rows": 3000888,
+  "raw_train_days": 1684,
+  "observed_zero_rows": 939130,
+  "start": "2013-01-01",
+  "cutoff": "2017-08-15",
+  "file_sha256": {
+    "train.csv": "99a1b7f4241821df10fa71f23abdd71c634f71f901e3cab1400c0f0c583f862c",
+    "test.csv": "087ec1ecec76dbba9ea2adb48b8b2fd527c7c59adb82b0dfb9f6f82739400d26",
+    "stores.csv": "af503b2bce11d7906d249f81cc0598f10e2addcc9f6c59aa2d95c9f2652c296b",
+    "holidays_events.csv": "81a183d6c4d691b57f84a0fde6bbf734a5b3c36a74b97378bf33a592648e2999"
+  },
+  "missing_calendar_dates": [
+    "2013-12-25",
+    "2014-12-25",
+    "2015-12-25",
+    "2016-12-25"
+  ],
+  "stores": 54,
+  "families": 33,
+  "series": 1782,
+  "forecast_start": "2017-08-16",
+  "forecast_end": "2017-08-31",
+  "forecast_rows": 28512,
+  "history_start": "2017-06-21",
+  "history_end": "2017-08-15",
+  "forecast_model": "LightGBM",
+  "folds": [
+    {
+      "start": "2017-07-15",
+      "end": "2017-07-30"
+    },
+    {
+      "start": "2017-07-31",
+      "end": "2017-08-15"
+    }
+  ]
+}
